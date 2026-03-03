@@ -4,8 +4,8 @@ import { Brain, BookOpen, Sparkles, Download } from 'lucide-react'
 import { NoteInput } from './components/NoteInput'
 import { ProcessingIndicator } from './components/ProcessingIndicator'
 import { ResultDisplay } from './components/ResultDisplay'
-import type { StudyGuide } from './lib/StudyProcessor'
-import { processNotes } from './lib/StudyProcessor'
+import type { StudyGuide } from './lib/StudyProcessor.ts'
+import { processNotes } from './lib/StudyProcessor.ts'
 
 function App() {
   const [notes, setNotes] = useState('')
