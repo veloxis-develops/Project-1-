@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import { Copy, Check, BookOpen, HelpCircle, FileText } from 'lucide-react'
-import type { StudyGuide } from '../lib/studyProcessor'
+import type { StudyGuide } from '../lib/StudyProcessor'
 
 interface ResultDisplayProps {
   studyGuide: StudyGuide
